@@ -12,8 +12,8 @@ Dokumen persiapan submission. Disusun dari pembacaan file proyek (read-only)
 | Test x402 E2E (`test-x402.mjs`) | **HIJAU** — diverifikasi 1 Des 20:44 (402 → bayar → 200, bogus proof → 402). |
 | Deploy testnet | **DONE + TERVERIFIKASI 1 Des 20:52** — vault `0x7F443ed1e6fBA13FDBaD34d6eE7d7CE2C35E0881`, tx `0xfd0a81e6…`, blok 4606736, gas 1.126.210 @ 1 gwei. |
 | Smoke test live testnet | **HIJAU 1 Des 20:56** — agen bayar 1 tUSD8 (memo "smoke-test"), pay tx `0x97ced844…`, merchant terima 1 tUSD8, remainingOf 0, vaultBalance 0. |
-| Repo GitHub publik | **DIBUAT 1 Des 21:00** — https://github.com/arefki/agentpayvault (publik, kosong); kode sedang di-push. |
-| Video demo | **SEDANG DIBUAT** (subagent, 5 adegan, 2–3 menit, narasi Inggris). |
+| Repo GitHub publik | **DIBUAT + KODE PUSHED 1 Des 21:02** — https://github.com/arefki/agentpayvault (publik, commit 1537116, 30 file); Website About terisi (DoraHacks). |
+| Video demo | **DONE + TERVERIFIKASI 1 Des 21:24** — 2:36, 5 adegan, narasi Inggris natural; YouTube (unlisted, eqiverse): https://youtu.be/6qlhSCr7wPQ. |
 | Submit DoraHacks | **BELUM.** Target 9 Des; batas keras 11 Des 15:00 WIB. |
 | Jawaban payout Discord | **BELUM DIBALAS.** Eki sudah tanya; tunggu balasan. |
 
@@ -135,7 +135,7 @@ Yang disiapkan (dari `Deploy.s.sol`, dibaca — bukan dijalankan):
 - [x] Perbaiki 3 temuan §1 (README checkbox, CHAIN_ID, fromBlock) — DONE + terverifikasi 1 Des 20:41–20:46 (temuan ke-4: denah foundry.toml di BUILD-PLAN, diperbaiki)
 - [x] Repo GitHub publik (MIT, tanpa secret) — DIBUAT 1 Des 21:00, kode sedang di-push
 - [x] README final + tabel LIVE vs MOCK — DONE (build/README.md, status diperbarui 1 Des 21:00)
-- [ ] Video demo + pitch — SEDANG DIBUAT (bukan 8 Des — dimajukan, target selesai 1–2 Des)
+- [x] Video demo + pitch — DONE 1 Des 21:24 (2:36, 5 adegan, diverifikasi sendiri) + di-upload YouTube (unlisted, eqiverse): https://youtu.be/6qlhSCr7wPQ
 - [ ] Submit DoraHacks (akun Eki rahmatarefqi@gmail.com) — target 9 Des,
       paling lambat 11 Des 12:00 WIB
 - [x] Eki join DoraHacks + register hackathon 2442 — DONE 1 Des 20:25 (lalaland, solo, Mid-Level)

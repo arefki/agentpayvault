@@ -57,3 +57,28 @@
 - Verifikasi: merchant balance 1.000.000 (1 tUSD8), remainingOf 0, vaultBalance 0. Owner masih pegang 4 tUSD8.
 - Catatan jujur: dua percobaan pertama gagal di tengah jalan — (1) sessionId dari simulasi kosong (grantSession ternyata tidak return value; sessionId ada di topics[1] event SessionGranted) + kunci agen pertama hilang karena cuma di variabel shell; (2) pay kedua kena RPC timeout + kunci agen kedua juga hilang. Perbaikan: kunci agen testnet sekarang disimpan di demo/.env (sudah di .gitignore sejak awal, testnet-only, disposable) + pay diulang sampai 3x. Sesi yang ditinggalkan (0xb0f34eb0… + 0xda8b2b…) kedaluwarsa ~1 jam, vault sudah 0 jadi tidak bisa dipakai belanja.
 - Berikutnya: video demo + repo GitHub publik + submit DoraHacks (target 9 Des).
+
+## 1 Des 2026 ~21:03 WIB — REPO PUBLIK + CODE PUSHED
+- Repo: https://github.com/arefki/agentpayvault (publik, dibuat via browser 21:00, deskripsi terisi; Website di About belum bisa diisi saat repo kosong — diisi setelah push pertama).
+- Commit pertama 1537116 (30 file, 1.973 insertions): kontrak + 14 test + demo + docs (README final, BUILD-LOG/PLAN, STUDY, SUBMISSION-PACKAGE) + broadcast deploy + MIT LICENSE. Submodule forge-std v1.17.0 (f3dae6e6) tercatat benar di index.
+- Push pertama GAGAL transient ("could not read Username") — helper + PAT terverifikasi OK (93 B, helper output 119 B); push ulang langsung berhasil (main -> main, remote HEAD 1537116). Penyebab kemungkinan keyring sesaat tidak merespons; bukan konfigurasi.
+- Secret scan sebelum commit: bersih — tidak ada .env/keystore/kunci di commit set; ANVIL_KEY di demo adalah kunci publik standar anvil (local only, sudah dikomentari di kode); demo-video/ di-.gitignore (scratch, tidak ikut commit).
+- Berikutnya: isi Website About (browser), video demo (subagent sedang jalan), submit DoraHacks (target 9 Des).
+
+## 1 Des 2026 ~21:03 WIB — Website About terisi + repo terverifikasi
+- Website di About repo: https://dorahacks.io/hackathon/qday/detail (diisi via browser cloud Env 2, href terverifikasi). Deskripsi tidak berubah.
+- Verifikasi halaman repo: README ter-render (judul AgentPayVault), daftar file lengkap (README, LICENSE, build/, demo/, foundry.toml/lock, remappings, STUDY/BUILD-PLAN/BUILD-LOG/SUBMISSION-PACKAGE, broadcast/, lib/, .gitignore, .gitmodules), commit 1537116 terverifikasi (1 commit, 1 branch).
+- Arahan Eki 21:03 WIB: bikin yang rapih + jangan ketara kayak AI pas submit — diteruskan ke subagent video (narasi natural, bukan robotik) dan akan diterapkan ke teks submit DoraHacks.
+
+## 1 Des 2026 ~21:24 WIB — VIDEO DIVERIFIKASI SENDIRI (yanti, bukan cuma klaim subagent)
+- File: agentpayvault-demo.mp4 — 155.92 dtk (2:36), 1920x1080, 24 fps, H.264 + AAC 48 kHz, subtitle track (eng), 6.655.378 byte. ffprobe cocok dengan klaim subagent.
+- Frame yang gua lihat sendiri (7 frame: t=5/20/45/75/110/145/152): S1 masalah + diagram Owner→Vault→Agent→Merchant (chips cap 10/expiry 1h/max 5/allowlist); S2 terminal demo lokal (deposit 100, grant, pay 3 ✓, merchant 3.0/remaining 7.0); S3 x402 (402 → PAY → 200, order-mx4rhlyf, 0.1 tUSD8); S4 panel on-chain (vault 0x7F44…, deploy tx 0xfd0a…, blok 4606736, gas 1.126.210 — SEMUA NILAI ASLI, cocok dengan yang gua verifikasi on-chain); S5 chips + link github.com/arefki/agentpayvault + dorahacks.io/hackathon/qday/detail.
+- Audio: mean volume −16.4 dB, max −1.1 dB (audio nyata sepanjang video); loudness −15.9 LUFS (klaim subagent, konsisten dengan volumedetect).
+- Catatan kecil (bukan blocker, tidak perlu re-render): narasi adegan 4 mengeja hash tx huruf per huruf ("x F D zero…") — canggung didengar tapi jujur, nilai di layar yang jadi bukti; caption adegan 3 mengeja "t U S D eight"; caption adegan 5 menduplikasi kalimat di layar. Video DINYATAKAN LAYAK SUBMIT.
+- Repo URL di adegan penutup TERKONFIRMASI: github.com/arefki/agentpayvault ada + publik (commit 1537116).
+- Berikutnya: upload YouTube (unlisted, channel eqiverse) → link video masuk README → push lagi → submit DoraHacks (target 9 Des).
+
+## 1 Des 2026 ~21:29 WIB — VIDEO DI-UPLOAD YOUTUBE (unlisted, eqiverse)
+- URL: https://youtu.be/6qlhSCr7wPQ (ID 6qlhSCr7wPQ). Judul: "AgentPayVault — Session-Scoped tUSD8 Spending for AI Agents (Aevum Testnet)". Visibilitas: Unlisted (terkonfirmasi di Content list + Detail page). Channel: eqiverse (eqiverse@gmail.com, @eqiverse-u1z, 2 subscriber) — BUKAN rahmatarefqi/EQIVERSE (terverifikasi sebelum upload). Deskripsi persis sesuai tugas (418 karakter, ada link GitHub). Bahasa: Inggris; kategori: Science & Technology. Durasi 2:36; pemrosesan SD + HD selesai. Audiens: Not made for kids. Tidak masuk playlist, tidak dipublikasikan di mana pun.
+- README diperbarui (link video di intro + Status: video ✓, repo ✓, submit ⏳) — commit + push ke-2 menyusul di bawah.
+- Berikutnya: submit DoraHacks (target 9 Des; batas keras 11 Des 15:00 WIB).

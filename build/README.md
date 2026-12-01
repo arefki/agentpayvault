@@ -6,6 +6,10 @@
 > merchants on-chain — never holding the owner's key, never spending past
 > its budget.
 
+**Demo video (2:36):** https://youtu.be/6qlhSCr7wPQ — problem, local demo,
+x402 flow, verified on-chain deployment + live payment, and the closing
+argument. Unlisted, channel eqiverse.
+
 ## The problem
 
 AI agents that pay on a human's behalf must not hold the owner's key and
@@ -119,5 +123,6 @@ STUDY.md / BUILD-PLAN.md / BUILD-LOG.md   study, plan, progress log
 - [x] Local demo (`agent-pay.mjs`) + x402-pattern E2E test green (verified 1 Dec 2026 20:41/20:44 WIB)
 - [x] Testnet deploy (1 Dec 2026 ~20:52 WIB — vault `0x7F443ed1e6fBA13FDBaD34d6eE7d7CE2C35E0881`, tx `0xfd0a81e6…`, verified on-chain)
 - [x] Live testnet smoke test (1 Dec 2026 ~20:56 WIB — agent paid 1 tUSD8 to a merchant, pay tx `0x97ced844…`, verified on-chain)
-- [ ] Video demo + pitch (in progress)
-- [ ] Public GitHub repo + DoraHacks submit (target 9 Dec 2026)
+- [x] Video demo + pitch (1 Dec 2026 — 2:36, 5 scenes, verified; YouTube unlisted: https://youtu.be/6qlhSCr7wPQ)
+- [x] Public GitHub repo (https://github.com/arefki/agentpayvault — commit 1537116, 30 files)
+- [ ] DoraHacks submit (target 9 Dec 2026)
