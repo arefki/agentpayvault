@@ -1,0 +1,6 @@
+build/out/
+build/cache/
+demo/node_modules/
+demo/.env
+*.log
+demo-video/
